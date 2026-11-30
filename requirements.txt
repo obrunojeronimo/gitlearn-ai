@@ -1,2 +1,5 @@
 httpx==0.29.0
 python-dotenv==1.2.4
+torch
+sentence-transformers
+numpy
