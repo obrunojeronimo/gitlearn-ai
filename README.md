@@ -1,8 +1,12 @@
 # GitLearn AI
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gitlearn-ai.streamlit.app/)
+
+**Live app:** [gitlearn-ai.streamlit.app](https://gitlearn-ai.streamlit.app/)
+
 Discover public GitHub repositories that can help you learn a subject. Search in Portuguese or English, add a learning goal, and explore repositories ranked from their metadata and README content.
 
-> V1.0.0 release candidate. Search results are automated suggestions, not certifications of educational quality.
+> V1.0.0. Search results are automated suggestions, not certifications of educational quality.
 
 ## Why
 

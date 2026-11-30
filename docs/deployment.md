@@ -18,13 +18,11 @@ The model is downloaded on first use from Hugging Face and cached by the runtime
 
 ## Streamlit Community Cloud
 
-1. Push the prepared source to a GitHub repository with the MIT `LICENSE` included.
-2. In Streamlit Community Cloud, create an app from the repository and choose `app.py` as the main file.
-3. Choose Python **3.14** in the advanced settings to match `.python-version` and the tested local runtime.
-4. In the app's Secrets settings, optionally add `GITHUB_TOKEN = "..."` if the anonymous Search API limit is too restrictive. The app reads this key with `st.secrets`; the token is optional and must not be placed in source or a committed file. The setting must be checked in the Community Cloud dashboard after app creation; this repository cannot show whether a Cloud secret is configured.
-5. Deploy. On first use, allow time for the CPU PyTorch and model caches to initialize. Review the app logs for deployment failures, without copying secrets into issue reports.
+**Production app:** [https://gitlearn-ai.streamlit.app/](https://gitlearn-ai.streamlit.app/). The V1.0.0 deployment was published successfully. The first production smoke test searched for `SQL com databricks` and returned seven results; this is the deployment result reported for this release, not a repeatable automated test.
 
-The Cloud service is external to this repository; no deployed URL is known or claimed here. Community Cloud controls available resources and may affect model cold-start latency.
+To publish a later source update, push the release source to GitHub, then use the Streamlit Community Cloud app settings to deploy the selected branch and `app.py`. Keep any optional `GITHUB_TOKEN` in the Cloud Secrets settings; the app reads it with `st.secrets`. Never put the token in source or a committed file. On cold start, allow time for CPU PyTorch and model caches to initialize. Review app logs for deployment failures without copying secrets into issue reports.
+
+Community Cloud controls available resources and may affect model cold-start latency. Deployment availability and behavior can change independently of this source repository.
 
 ## Dependency and model notes
 

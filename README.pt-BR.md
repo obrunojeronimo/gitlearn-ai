@@ -1,8 +1,12 @@
 # GitLearn AI
 
+[![Abrir no Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gitlearn-ai.streamlit.app/)
+
+**Aplicação online:** [gitlearn-ai.streamlit.app](https://gitlearn-ai.streamlit.app/)
+
 Descubra repositórios públicos do GitHub para aprender um assunto. Pesquise em português ou inglês, informe um objetivo de aprendizagem e explore repositórios classificados com base nos metadados e no conteúdo do README.
 
-> Candidato à versão V1.0.0. Os resultados são sugestões automáticas, não certificações de qualidade educacional.
+> V1.0.0. Os resultados são sugestões automáticas, não certificações de qualidade educacional.
 
 ## Problema
 

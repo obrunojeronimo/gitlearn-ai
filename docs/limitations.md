@@ -11,4 +11,4 @@
 - The app caches results only in process memory. Deploys and restarts clear the cache; concurrent users share bounded cache entries.
 - CPU model download and first inference may be slow or constrained by Community Cloud memory/runtime limits.
 - Unit tests use mocks. Live GitHub behavior and the hosted Cloud build require separate environment validation.
-- No project license has been selected or applied. This is an outstanding publication decision for the author.
+- The project source is licensed under MIT; see [LICENSE](../LICENSE). This does not change the licenses of external repository content, the model, or dependencies.
