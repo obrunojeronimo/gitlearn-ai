@@ -1,5 +1,5 @@
 httpx==0.29.0
 python-dotenv==1.2.4
-torch
-sentence-transformers
-numpy
+torch==2.15.0+cpu
+sentence-transformers==6.3.0
+numpy==2.5.5
