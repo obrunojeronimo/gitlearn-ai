@@ -20,6 +20,10 @@ class EmbeddingModel:
 
         return self.model.get_embedding_dimension()
 
+    @property
+    def tokenizer(self):
+        return self.model.tokenizer
+
     def encode_documents(
         self,
         documents: list[str],
@@ -28,6 +32,8 @@ class EmbeddingModel:
 
         if not documents:
             raise ValueError("Nenhum documento informado.")
+        if batch_size <= 0:
+            raise ValueError("batch_size deve ser positivo.")
 
         passages = [
             f"passage: {document}"
@@ -39,7 +45,7 @@ class EmbeddingModel:
             batch_size=batch_size,
             normalize_embeddings=True,
             convert_to_numpy=True,
-            show_progress_bar=True
+            show_progress_bar=False
         )
 
         return embeddings.astype(np.float32)

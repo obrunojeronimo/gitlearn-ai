@@ -83,3 +83,44 @@ class TextProcessor:
                 break
 
         return chunks
+
+    @staticmethod
+    def clean_external_text(text: str) -> str:
+        """Remove common Markdown/HTML noise without rendering external markup."""
+        from html import unescape
+
+        text = unescape(text or "")
+        text = re.sub(r"<!--.*?-->", " ", text, flags=re.DOTALL)
+        text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text)
+        text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
+        text = re.sub(r"<[^>]{0,500}>", " ", text)
+        text = re.sub(r"https?://\S+", " ", text)
+        text = re.sub(r"^#{1,6}\s*", "", text, flags=re.MULTILINE)
+        return re.sub(r"\s+", " ", text).strip()
+
+    @staticmethod
+    def chunk_by_tokens(
+        text: str,
+        tokenizer,
+        *,
+        max_tokens: int = 450,
+        overlap: int = 48,
+    ) -> list[str]:
+        """Split text by the model tokenizer so passage prefixes fit the context."""
+        if max_tokens <= 0 or not 0 <= overlap < max_tokens:
+            raise ValueError("Limites de tokens inválidos.")
+        if not text.strip():
+            return []
+        token_ids = tokenizer.encode(text, add_special_tokens=False)
+        if not token_ids:
+            return []
+        step = max_tokens - overlap
+        chunks = []
+        for start in range(0, len(token_ids), step):
+            piece = token_ids[start : start + max_tokens]
+            chunk = tokenizer.decode(piece, skip_special_tokens=True).strip()
+            if chunk:
+                chunks.append(chunk)
+            if start + max_tokens >= len(token_ids):
+                break
+        return chunks

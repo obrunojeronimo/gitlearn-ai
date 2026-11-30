@@ -1,36 +1,61 @@
 # Python
 __pycache__/
 *.py[cod]
+*.pyd
 .venv/
+venv/
+env/
 
-# Environment
+# Environment and secrets
 .env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+.secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
 
-# IDE
+# IDE and OS
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
 
-# Tests
+# Tests and tooling
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .coverage
-
-# Raw data
-data/raw/*
-!data/raw/.gitkeep
-
-# Processed data
-data/processed/*
-!data/processed/.gitkeep
-
-# Vector storage
-data/vector_store/*
-!data/vector_store/.gitkeep
+htmlcov/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Logs
+# Logs and temporary files
 *.log
+*.tmp
+*.temp
 
-# Models
+# Generated data, embeddings, indexes, and model weights
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/vector_store/*
+!data/vector_store/.gitkeep
+data/evaluation/*
+!data/evaluation/.gitkeep
+data/evaluation/results.json
 models/
 .cache/
+*.npy
+*.faiss
+*.index
+*.pt
+*.pth
+*.safetensors

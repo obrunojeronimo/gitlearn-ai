@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="220" viewBox="0 0 1080 220" role="img" aria-labelledby="title desc">
+  <title id="title">GitLearn AI retrieval flow</title>
+  <desc id="desc">Streamlit input flows through GitHub search, bounded README text, token-aware chunks, multilingual E5, NumPy ranking, and result evidence.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#52616b"/></marker></defs>
+  <rect width="1080" height="220" rx="18" fill="#f5f8fa"/>
+  <g font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#102a43" stroke="#3b82a0" stroke-width="2">
+    <rect x="20" y="75" width="125" height="68" rx="12" fill="#e6f4f1"/><text x="82" y="104" stroke="none">Streamlit</text><text x="82" y="124" stroke="none">input</text>
+    <rect x="180" y="75" width="145" height="68" rx="12" fill="#e6f4f1"/><text x="252" y="104" stroke="none">GitHub</text><text x="252" y="124" stroke="none">search</text>
+    <rect x="360" y="75" width="145" height="68" rx="12" fill="#e6f4f1"/><text x="432" y="104" stroke="none">Bounded README</text><text x="432" y="124" stroke="none">and cleanup</text>
+    <rect x="540" y="75" width="145" height="68" rx="12" fill="#e6f4f1"/><text x="612" y="104" stroke="none">Token-aware</text><text x="612" y="124" stroke="none">chunks</text>
+    <rect x="720" y="75" width="145" height="68" rx="12" fill="#e6f4f1"/><text x="792" y="104" stroke="none">E5 + NumPy</text><text x="792" y="124" stroke="none">ranking</text>
+    <rect x="900" y="75" width="155" height="68" rx="12" fill="#e6f4f1"/><text x="977" y="104" stroke="none">Results with</text><text x="977" y="124" stroke="none">evidence</text>
+  </g>
+  <g stroke="#52616b" stroke-width="2" marker-end="url(#arrow)"><path d="M145 109 H174"/><path d="M325 109 H354"/><path d="M505 109 H534"/><path d="M685 109 H714"/><path d="M865 109 H894"/></g>
+</svg>
